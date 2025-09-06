@@ -1,0 +1,9 @@
+siozy\start\sateshulkersdisable\configs\Config.class
+siozy\start\sateshulkersdisable\commands\ReloadSubCommand.class
+siozy\start\sateshulkersdisable\configs\StatusConfig.class
+siozy\start\sateshulkersdisable\menus\MainMenu.class
+siozy\start\sateshulkersdisable\handlers\ClickHandler.class
+siozy\start\sateshulkersdisable\menus\items\ChangeStatusItem.class
+siozy\start\sateshulkersdisable\commands\ShulkerDisableCommand.class
+siozy\start\sateshulkersdisable\SateShulkersDisable.class
+siozy\start\sateshulkersdisable\handlers\InvPickupHandler.class

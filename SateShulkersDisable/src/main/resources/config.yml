@@ -1,0 +1,9 @@
+status:
+  material: ""
+  displayName: ""
+  lore:
+    - "[status]"
+  enchanted: true
+messages:
+  successEdit: ""
+  cannotInsertShulker: ""

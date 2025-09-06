@@ -1,0 +1,13 @@
+name: SateShulkersDisable
+version: '${project.version}'
+main: siozy.start.sateshulkersdisable.SateShulkersDisable
+api-version: '1.16'
+commands:
+  sateshulkersdisable:
+    aliases:
+      - ssd
+      - satesd
+      - sshulkersd
+
+depend:
+  - LunaSpring
